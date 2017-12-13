@@ -37,5 +37,5 @@ O padrão MVP (Model - View - Presenter) tem como finalidade separar a camada de
 > Referência: https://www.devmedia.com.br/o-padrao-mvp-model-view-presenter/3043
 
 
-## Conclusão
+# Conclusão
 Constatei em minha experiência que o desenvolvimento de sistemas GIS apesar do código ficar pequeno com a utilização de API, existe bastante manipulação de componentes (inclusive a criação) e pode gerar problemas em relação a manutenção devido a acoplamento e desorganização. Por isso, a busca por desacoplamento de código contribuiria muito para um melhor desenvolvimento de software na tecgeo. 
