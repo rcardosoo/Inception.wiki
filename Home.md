@@ -3,7 +3,7 @@
 
 Este documento tem por finalidade relatar a identificação de padrões de projeto com base no estudo de padrões e na  experiência adquirida no desenvolvimento de um sistema GIS passado como exercício.
 
-# COMPORTAMENTO
+#  COMPORTAMENTO
 ## PADRÃO CHAIN OF RESPONSABILITY 
 
 ### Aplicação Prática
