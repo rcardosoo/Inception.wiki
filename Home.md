@@ -28,7 +28,7 @@ O padrão factory method seria interessante devido a quantidade de instanciaçõ
 
 > Referência: https://brizeno.wordpress.com/2011/09/17/mao-na-massa-factory-method/
 
-# PADRÕES ARQUITETURAIS
+# ARQUITETURA
 ## PADRÃO MVP
 
 ### Aplicação Prática
